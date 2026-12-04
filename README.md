@@ -5,7 +5,7 @@
 - Languages: Java, Python, Lua, C++
 - How to reach me: remenkemi on Discord
 - Engineering Student
-- ⲟⲩⲣⲉⲙⲛ̀ⲭⲏⲙⲓ - Coptic! ☦️🇪🇬
+- ⲟⲩⲣⲉⲙⲛ̀ⲭⲏⲙⲓ - Coptic
 
 <p align="center">
   <a href="https://github.com/remenkemi">
